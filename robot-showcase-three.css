@@ -1,0 +1,18 @@
+.unitree-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.unitree-grid .unitree-photo { height: 285px; }
+.unitree-grid .unitree-photo > b { font-size: 46px; }
+.unitree-grid .unitree-body { padding: 25px; }
+.unitree-grid .unitree-heading h3 { font-size: 22px; }
+.unitree-grid .unitree-body > p { min-height: 92px; }
+.agilex-card .unitree-photo img { object-position: center 48%; }
+.agilex-card .unitree-photo > b { font-size: 38px; }
+
+@media (max-width: 760px) {
+  .unitree-grid { grid-template-columns: 1fr; }
+  .unitree-grid .unitree-photo { height: 270px; }
+  .unitree-grid .unitree-body > p { min-height: 0; }
+}

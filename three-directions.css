@@ -1,0 +1,12 @@
+.company-hero-visual .zhifu-node{left:5%;top:10%}
+.company-hero-visual .kitchen-node{right:5%;top:10%}
+.company-hero-visual .kg-node{right:5%;bottom:8%}
+.company-hero-visual .signal-a{width:26%;left:27%;top:29%;transform:rotate(19deg)}
+.company-hero-visual .signal-b{width:26%;left:51%;top:30%;transform:rotate(-18deg)}
+.company-hero-visual .signal-c{width:28%;left:52%;top:57%;transform:rotate(23deg)}
+.portfolio-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.portfolio-grid .research-card{grid-column:auto;background:linear-gradient(145deg,#15111b,#1d1726)}
+.portfolio-copy h3{font-size:clamp(1.8rem,2.7vw,2.4rem)}
+.portfolio-copy>p{min-height:9.5rem}
+@media(max-width:1000px){.portfolio-grid{grid-template-columns:1fr 1fr}.portfolio-grid .kindergarten-card{grid-column:1/-1}.portfolio-copy>p{min-height:0}}
+@media(max-width:760px){.company-hero-visual{min-height:500px}.company-hero-visual .zhifu-node{left:2%;top:3%}.company-hero-visual .kitchen-node{right:2%;top:3%}.company-hero-visual .kg-node{right:2%;bottom:3%}.company-product-node{width:145px}.portfolio-grid{grid-template-columns:1fr}.portfolio-grid .kindergarten-card{grid-column:auto}}
