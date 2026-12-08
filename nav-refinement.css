@@ -1,0 +1,16 @@
+.nav nav {
+  margin-right: 0;
+}
+
+.product-chapter h2 {
+  font-size: clamp(34px, 3.7vw, 54px);
+  line-height: 1.12;
+  text-wrap: balance;
+  word-break: keep-all;
+}
+
+@media (max-width: 900px) {
+  .product-chapter h2 {
+    max-width: 16em;
+  }
+}
