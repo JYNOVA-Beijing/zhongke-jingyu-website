@@ -1,0 +1,1779 @@
+{
+  "schema_version": "1.2.0",
+  "id": "recipe-video-144",
+  "title": "苦瓜炒蛋",
+  "title_status": "user_confirmed",
+  "source": {
+    "filename": "144.mp4",
+    "duration_s": 747.591,
+    "original_width": 640,
+    "original_height": 480,
+    "analysis_method": "visual_keyframe_review",
+    "audio_transcribed": false,
+    "note": "关键节点按画面审阅分段，起止时间为近似边界；截图时间是原片中的实际取帧位置。视频时长不代表推荐操作时长。网页视频为压缩副本。"
+  },
+  "ingredients": [
+    {
+      "id": "bittermelon",
+      "name": "苦瓜",
+      "quantity": null,
+      "unit": null,
+      "status": "observed",
+      "evidence_time_s": 0,
+      "note": "长条剖开、去瓤后焯水，随后切碎；未核定重量。"
+    },
+    {
+      "id": "eggs",
+      "name": "鸡蛋",
+      "quantity": null,
+      "unit": null,
+      "status": "observed",
+      "evidence_time_s": 90,
+      "note": "视频可见打蛋与搅散；使用数量未逐个核定。"
+    },
+    {
+      "id": "scallion",
+      "name": "大葱",
+      "quantity": null,
+      "unit": null,
+      "status": "observed",
+      "evidence_time_s": 135,
+      "note": "切碎后与蛋液混合；用量未称重。"
+    },
+    {
+      "id": "oil",
+      "name": "食用油",
+      "quantity": null,
+      "unit": null,
+      "status": "observed",
+      "evidence_time_s": 435,
+      "note": "下锅前加入；油的品种和体积不明。"
+    },
+    {
+      "id": "seasoning",
+      "name": "食盐",
+      "quantity": null,
+      "unit": null,
+      "status": "user_confirmed",
+      "evidence_time_s": 380,
+      "note": "用户确认白色调味料为食盐；视频可见添加动作，用量未核定。"
+    }
+  ],
+  "equipment": [
+    "菜刀与砧板",
+    "搅拌碗与筷子",
+    "焯水锅",
+    "炒锅与锅铲"
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "title": "剖开苦瓜，刮去内瓤",
+      "start_s": 0,
+      "end_s": 64,
+      "frame_s": 25,
+      "image": "assets/prep.jpg",
+      "action": "苦瓜被纵向剖成长条，再用勺子刮去内部的籽和内瓤。",
+      "cue": "观察长条内侧：明显的籽与疏松内瓤已被去除。",
+      "observation": "视频没有展示称重，保留真实操作，不补写克数。",
+      "phase": "备料"
+    },
+    {
+      "id": 2,
+      "title": "打入鸡蛋，搅散蛋液",
+      "start_s": 64,
+      "end_s": 130,
+      "frame_s": 120,
+      "image": "assets/egg.jpg",
+      "action": "鸡蛋被逐个打入碗中，随后用筷子搅散，蛋清与蛋黄逐渐混合。",
+      "cue": "碗内逐渐形成均匀的黄色蛋液。",
+      "observation": "画面确认使用鸡蛋；数量未逐个核定。",
+      "phase": "备料"
+    },
+    {
+      "title": "切碎大葱，加入蛋液",
+      "start_s": 130,
+      "end_s": 156,
+      "frame_s": 135,
+      "image": "assets/scallion.jpg",
+      "action": "大葱在砧板上被切碎，随后加入装有蛋液的碗中。",
+      "cue": "长段大葱变为细碎葱粒，蛋液中出现浅色颗粒。",
+      "observation": "切葱过程可见，未展示称重。",
+      "phase": "备料",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "title": "苦瓜入水，焯后捞出",
+      "start_s": 156,
+      "end_s": 184,
+      "frame_s": 165,
+      "image": "assets/blanch.jpg",
+      "action": "苦瓜长条在热水锅中短暂加热，随后被筷子夹出并放入盘中。",
+      "cue": "可见苦瓜在水中加热，再被转移到盘内。",
+      "observation": "片段记录的是视频中的焯水与捞出过程。",
+      "phase": "焯水"
+    },
+    {
+      "id": 5,
+      "title": "先切细条，再切成碎粒",
+      "start_s": 184,
+      "end_s": 370,
+      "frame_s": 275,
+      "image": "assets/chop.jpg",
+      "action": "焯水后的苦瓜分批切成细条、再切成小粒，随后转移到蛋液碗中。",
+      "cue": "长条逐渐变为细碎绿粒，并分批与蛋液汇合。",
+      "observation": "视频包含多轮切碎与转移，这里归为同一阶段。",
+      "phase": "切配"
+    },
+    {
+      "id": 6,
+      "title": "加入食盐，拌匀蛋液",
+      "start_s": 370,
+      "end_s": 390,
+      "frame_s": 380,
+      "image": "assets/mix.jpg",
+      "action": "碗内的苦瓜碎与蛋液混合，并加入食盐；随后继续搅拌。",
+      "cue": "碗中是黄色蛋液与绿色碎粒的混合物。",
+      "observation": "食盐名称由用户确认，添加量未核定。",
+      "phase": "调味"
+    },
+    {
+      "id": 7,
+      "title": "转向灶台，热锅加油",
+      "start_s": 390,
+      "end_s": 453,
+      "frame_s": 435,
+      "image": "assets/oil.jpg",
+      "action": "混合蛋液移到灶台旁，炒锅加热后加入食用油。",
+      "cue": "视频可见油瓶向锅内加油。",
+      "observation": "油瓶加油动作可见，油的品种及用量未确认。",
+      "phase": "热锅",
+      "temperature_reference": {
+        "min_c": 35,
+        "max_c": 169,
+        "provenance": "event_based_generated_reference",
+        "is_measured": false
+      }
+    },
+    {
+      "id": 8,
+      "title": "倒入蛋液，等待边缘凝固",
+      "start_s": 453,
+      "end_s": 490,
+      "frame_s": 460,
+      "image": "assets/pour.jpg",
+      "action": "苦瓜蛋液从碗中倒入炒锅，铺展开来，边缘逐渐出现凝固的蛋层。",
+      "cue": "外围先出现浅黄色凝固层，中心仍能看见湿润蛋液。",
+      "observation": "原片约 07:33 开始倒入混合蛋液。",
+      "phase": "煎炒",
+      "temperature_reference": {
+        "min_c": 120,
+        "max_c": 170,
+        "provenance": "event_based_generated_reference",
+        "is_measured": false
+      }
+    },
+    {
+      "id": 9,
+      "title": "用锅铲翻动，炒成松散块",
+      "start_s": 490,
+      "end_s": 725,
+      "frame_s": 650,
+      "image": "assets/stir.jpg",
+      "action": "锅铲将凝固的蛋层翻起、分开，随后持续翻动，苦瓜与鸡蛋逐渐形成松散小块。",
+      "cue": "大片蛋液变成松散的黄绿相间小块。",
+      "observation": "画面可见从成片蛋层到松散蛋块的变化。",
+      "phase": "煎炒",
+      "temperature_reference": {
+        "min_c": 135,
+        "max_c": 160,
+        "provenance": "event_based_generated_reference",
+        "is_measured": false
+      }
+    },
+    {
+      "id": 10,
+      "title": "倾锅装盘，完成出锅",
+      "start_s": 725,
+      "end_s": 747.591,
+      "frame_s": 743,
+      "image": "assets/finish.jpg",
+      "action": "炒锅向盘子方向倾斜，锅铲辅助将苦瓜炒蛋盛入盘中，完成出锅。",
+      "cue": "菜肴由锅内转入盘中，视频结束。",
+      "observation": "成品为视频真实画面，未使用生成图片。",
+      "phase": "出锅",
+      "temperature_reference": {
+        "min_c": 140,
+        "max_c": 157,
+        "provenance": "event_based_generated_reference",
+        "is_measured": false
+      }
+    }
+  ],
+  "review_required": [
+    "核定鸡蛋数量与各项用量",
+    "精修步骤起止时间",
+    "补充语音转录"
+  ],
+  "temperature": {
+    "label": "锅温参考曲线",
+    "provenance": "event_based_generated_reference",
+    "is_measured": false,
+    "unit": "celsius",
+    "target": "stir_fry_pan_surface_reference",
+    "scope": {
+      "start_s": 390,
+      "end_s": 747.591
+    },
+    "method": "人工设定与视频事件对齐的温度锚点，使用平滑插值生成参考走势；不由像素反演，不代表传感器测量。",
+    "assumptions": [
+      "初始炒锅温度设为35°C",
+      "加热到蛋液入锅前约170°C",
+      "投料后下降至约120°C",
+      "翻炒阶段恢复并在约135–160°C变化",
+      "出锅阶段假设离火并降至约140°C"
+    ],
+    "exclusions": [
+      "焯水锅的水温和锅温",
+      "食物中心温度"
+    ],
+    "anchors": [
+      {
+        "video_time_s": 390,
+        "temperature_c": 35
+      },
+      {
+        "video_time_s": 410,
+        "temperature_c": 85
+      },
+      {
+        "video_time_s": 433,
+        "temperature_c": 145
+      },
+      {
+        "video_time_s": 438,
+        "temperature_c": 140
+      },
+      {
+        "video_time_s": 450,
+        "temperature_c": 165
+      },
+      {
+        "video_time_s": 453,
+        "temperature_c": 170
+      },
+      {
+        "video_time_s": 465,
+        "temperature_c": 120
+      },
+      {
+        "video_time_s": 490,
+        "temperature_c": 135
+      },
+      {
+        "video_time_s": 530,
+        "temperature_c": 145
+      },
+      {
+        "video_time_s": 590,
+        "temperature_c": 150
+      },
+      {
+        "video_time_s": 650,
+        "temperature_c": 155
+      },
+      {
+        "video_time_s": 680,
+        "temperature_c": 148
+      },
+      {
+        "video_time_s": 715,
+        "temperature_c": 160
+      },
+      {
+        "video_time_s": 725,
+        "temperature_c": 157
+      },
+      {
+        "video_time_s": 747.591,
+        "temperature_c": 140
+      }
+    ],
+    "events": [
+      {
+        "time_s": 390,
+        "name": "开始热锅",
+        "temperature_c": 35,
+        "step_id": 7,
+        "description": "参考起点设为约 35°C，空锅逐渐升温。"
+      },
+      {
+        "time_s": 435,
+        "name": "加入食用油",
+        "temperature_c": 144,
+        "step_id": 7,
+        "description": "加入油后出现轻微回落，随后继续升温。"
+      },
+      {
+        "time_s": 453,
+        "name": "混合蛋液入锅",
+        "temperature_c": 170,
+        "step_id": 8,
+        "description": "投料前约 170°C，随后因食材吸热降至约 120°C。"
+      },
+      {
+        "time_s": 490,
+        "name": "持续翻炒",
+        "temperature_c": 135,
+        "step_id": 9,
+        "description": "锅温逐渐回升，参考走势在约 135–160°C 间变化。"
+      },
+      {
+        "time_s": 725,
+        "name": "倾锅装盘",
+        "temperature_c": 157,
+        "step_id": 10,
+        "description": "按锅体离开火源的过程，设定降温至约 140°C。"
+      }
+    ],
+    "samples": [
+      {
+        "video_time_s": 390,
+        "temperature_c": 35.0
+      },
+      {
+        "video_time_s": 391,
+        "temperature_c": 35.4
+      },
+      {
+        "video_time_s": 392,
+        "temperature_c": 36.4
+      },
+      {
+        "video_time_s": 393,
+        "temperature_c": 38.0
+      },
+      {
+        "video_time_s": 394,
+        "temperature_c": 40.2
+      },
+      {
+        "video_time_s": 395,
+        "temperature_c": 42.8
+      },
+      {
+        "video_time_s": 396,
+        "temperature_c": 45.8
+      },
+      {
+        "video_time_s": 397,
+        "temperature_c": 49.1
+      },
+      {
+        "video_time_s": 398,
+        "temperature_c": 52.6
+      },
+      {
+        "video_time_s": 399,
+        "temperature_c": 56.3
+      },
+      {
+        "video_time_s": 400,
+        "temperature_c": 60.0
+      },
+      {
+        "video_time_s": 401,
+        "temperature_c": 63.7
+      },
+      {
+        "video_time_s": 402,
+        "temperature_c": 67.4
+      },
+      {
+        "video_time_s": 403,
+        "temperature_c": 70.9
+      },
+      {
+        "video_time_s": 404,
+        "temperature_c": 74.2
+      },
+      {
+        "video_time_s": 405,
+        "temperature_c": 77.2
+      },
+      {
+        "video_time_s": 406,
+        "temperature_c": 79.8
+      },
+      {
+        "video_time_s": 407,
+        "temperature_c": 82.0
+      },
+      {
+        "video_time_s": 408,
+        "temperature_c": 83.6
+      },
+      {
+        "video_time_s": 409,
+        "temperature_c": 84.6
+      },
+      {
+        "video_time_s": 410,
+        "temperature_c": 85.0
+      },
+      {
+        "video_time_s": 411,
+        "temperature_c": 85.3
+      },
+      {
+        "video_time_s": 412,
+        "temperature_c": 86.3
+      },
+      {
+        "video_time_s": 413,
+        "temperature_c": 87.8
+      },
+      {
+        "video_time_s": 414,
+        "temperature_c": 89.8
+      },
+      {
+        "video_time_s": 415,
+        "temperature_c": 92.3
+      },
+      {
+        "video_time_s": 416,
+        "temperature_c": 95.1
+      },
+      {
+        "video_time_s": 417,
+        "temperature_c": 98.3
+      },
+      {
+        "video_time_s": 418,
+        "temperature_c": 101.7
+      },
+      {
+        "video_time_s": 419,
+        "temperature_c": 105.4
+      },
+      {
+        "video_time_s": 420,
+        "temperature_c": 109.2
+      },
+      {
+        "video_time_s": 421,
+        "temperature_c": 113.0
+      },
+      {
+        "video_time_s": 422,
+        "temperature_c": 117.0
+      },
+      {
+        "video_time_s": 423,
+        "temperature_c": 120.8
+      },
+      {
+        "video_time_s": 424,
+        "temperature_c": 124.6
+      },
+      {
+        "video_time_s": 425,
+        "temperature_c": 128.3
+      },
+      {
+        "video_time_s": 426,
+        "temperature_c": 131.7
+      },
+      {
+        "video_time_s": 427,
+        "temperature_c": 134.9
+      },
+      {
+        "video_time_s": 428,
+        "temperature_c": 137.7
+      },
+      {
+        "video_time_s": 429,
+        "temperature_c": 140.2
+      },
+      {
+        "video_time_s": 430,
+        "temperature_c": 142.2
+      },
+      {
+        "video_time_s": 431,
+        "temperature_c": 143.7
+      },
+      {
+        "video_time_s": 432,
+        "temperature_c": 144.7
+      },
+      {
+        "video_time_s": 433,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 434,
+        "temperature_c": 144.5
+      },
+      {
+        "video_time_s": 435,
+        "temperature_c": 143.2
+      },
+      {
+        "video_time_s": 436,
+        "temperature_c": 141.8
+      },
+      {
+        "video_time_s": 437,
+        "temperature_c": 140.5
+      },
+      {
+        "video_time_s": 438,
+        "temperature_c": 140.0
+      },
+      {
+        "video_time_s": 439,
+        "temperature_c": 140.5
+      },
+      {
+        "video_time_s": 440,
+        "temperature_c": 141.9
+      },
+      {
+        "video_time_s": 441,
+        "temperature_c": 143.9
+      },
+      {
+        "video_time_s": 442,
+        "temperature_c": 146.5
+      },
+      {
+        "video_time_s": 443,
+        "temperature_c": 149.4
+      },
+      {
+        "video_time_s": 444,
+        "temperature_c": 152.5
+      },
+      {
+        "video_time_s": 445,
+        "temperature_c": 155.6
+      },
+      {
+        "video_time_s": 446,
+        "temperature_c": 158.5
+      },
+      {
+        "video_time_s": 447,
+        "temperature_c": 161.1
+      },
+      {
+        "video_time_s": 448,
+        "temperature_c": 163.1
+      },
+      {
+        "video_time_s": 449,
+        "temperature_c": 164.5
+      },
+      {
+        "video_time_s": 450,
+        "temperature_c": 165.0
+      },
+      {
+        "video_time_s": 451,
+        "temperature_c": 166.3
+      },
+      {
+        "video_time_s": 452,
+        "temperature_c": 168.7
+      },
+      {
+        "video_time_s": 453,
+        "temperature_c": 170.0
+      },
+      {
+        "video_time_s": 454,
+        "temperature_c": 169.0
+      },
+      {
+        "video_time_s": 455,
+        "temperature_c": 166.3
+      },
+      {
+        "video_time_s": 456,
+        "temperature_c": 162.2
+      },
+      {
+        "video_time_s": 457,
+        "temperature_c": 157.0
+      },
+      {
+        "video_time_s": 458,
+        "temperature_c": 151.2
+      },
+      {
+        "video_time_s": 459,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 460,
+        "temperature_c": 138.8
+      },
+      {
+        "video_time_s": 461,
+        "temperature_c": 133.0
+      },
+      {
+        "video_time_s": 462,
+        "temperature_c": 127.8
+      },
+      {
+        "video_time_s": 463,
+        "temperature_c": 123.7
+      },
+      {
+        "video_time_s": 464,
+        "temperature_c": 121.0
+      },
+      {
+        "video_time_s": 465,
+        "temperature_c": 120.0
+      },
+      {
+        "video_time_s": 466,
+        "temperature_c": 120.1
+      },
+      {
+        "video_time_s": 467,
+        "temperature_c": 120.3
+      },
+      {
+        "video_time_s": 468,
+        "temperature_c": 120.6
+      },
+      {
+        "video_time_s": 469,
+        "temperature_c": 121.0
+      },
+      {
+        "video_time_s": 470,
+        "temperature_c": 121.6
+      },
+      {
+        "video_time_s": 471,
+        "temperature_c": 122.2
+      },
+      {
+        "video_time_s": 472,
+        "temperature_c": 122.9
+      },
+      {
+        "video_time_s": 473,
+        "temperature_c": 123.6
+      },
+      {
+        "video_time_s": 474,
+        "temperature_c": 124.4
+      },
+      {
+        "video_time_s": 475,
+        "temperature_c": 125.3
+      },
+      {
+        "video_time_s": 476,
+        "temperature_c": 126.2
+      },
+      {
+        "video_time_s": 477,
+        "temperature_c": 127.1
+      },
+      {
+        "video_time_s": 478,
+        "temperature_c": 127.9
+      },
+      {
+        "video_time_s": 479,
+        "temperature_c": 128.8
+      },
+      {
+        "video_time_s": 480,
+        "temperature_c": 129.7
+      },
+      {
+        "video_time_s": 481,
+        "temperature_c": 130.6
+      },
+      {
+        "video_time_s": 482,
+        "temperature_c": 131.4
+      },
+      {
+        "video_time_s": 483,
+        "temperature_c": 132.1
+      },
+      {
+        "video_time_s": 484,
+        "temperature_c": 132.8
+      },
+      {
+        "video_time_s": 485,
+        "temperature_c": 133.4
+      },
+      {
+        "video_time_s": 486,
+        "temperature_c": 134.0
+      },
+      {
+        "video_time_s": 487,
+        "temperature_c": 134.4
+      },
+      {
+        "video_time_s": 488,
+        "temperature_c": 134.7
+      },
+      {
+        "video_time_s": 489,
+        "temperature_c": 134.9
+      },
+      {
+        "video_time_s": 490,
+        "temperature_c": 135.0
+      },
+      {
+        "video_time_s": 491,
+        "temperature_c": 135.0
+      },
+      {
+        "video_time_s": 492,
+        "temperature_c": 135.1
+      },
+      {
+        "video_time_s": 493,
+        "temperature_c": 135.2
+      },
+      {
+        "video_time_s": 494,
+        "temperature_c": 135.3
+      },
+      {
+        "video_time_s": 495,
+        "temperature_c": 135.4
+      },
+      {
+        "video_time_s": 496,
+        "temperature_c": 135.6
+      },
+      {
+        "video_time_s": 497,
+        "temperature_c": 135.8
+      },
+      {
+        "video_time_s": 498,
+        "temperature_c": 136.0
+      },
+      {
+        "video_time_s": 499,
+        "temperature_c": 136.3
+      },
+      {
+        "video_time_s": 500,
+        "temperature_c": 136.6
+      },
+      {
+        "video_time_s": 501,
+        "temperature_c": 136.9
+      },
+      {
+        "video_time_s": 502,
+        "temperature_c": 137.2
+      },
+      {
+        "video_time_s": 503,
+        "temperature_c": 137.5
+      },
+      {
+        "video_time_s": 504,
+        "temperature_c": 137.8
+      },
+      {
+        "video_time_s": 505,
+        "temperature_c": 138.2
+      },
+      {
+        "video_time_s": 506,
+        "temperature_c": 138.5
+      },
+      {
+        "video_time_s": 507,
+        "temperature_c": 138.9
+      },
+      {
+        "video_time_s": 508,
+        "temperature_c": 139.3
+      },
+      {
+        "video_time_s": 509,
+        "temperature_c": 139.6
+      },
+      {
+        "video_time_s": 510,
+        "temperature_c": 140.0
+      },
+      {
+        "video_time_s": 511,
+        "temperature_c": 140.4
+      },
+      {
+        "video_time_s": 512,
+        "temperature_c": 140.7
+      },
+      {
+        "video_time_s": 513,
+        "temperature_c": 141.1
+      },
+      {
+        "video_time_s": 514,
+        "temperature_c": 141.5
+      },
+      {
+        "video_time_s": 515,
+        "temperature_c": 141.8
+      },
+      {
+        "video_time_s": 516,
+        "temperature_c": 142.2
+      },
+      {
+        "video_time_s": 517,
+        "temperature_c": 142.5
+      },
+      {
+        "video_time_s": 518,
+        "temperature_c": 142.8
+      },
+      {
+        "video_time_s": 519,
+        "temperature_c": 143.1
+      },
+      {
+        "video_time_s": 520,
+        "temperature_c": 143.4
+      },
+      {
+        "video_time_s": 521,
+        "temperature_c": 143.7
+      },
+      {
+        "video_time_s": 522,
+        "temperature_c": 144.0
+      },
+      {
+        "video_time_s": 523,
+        "temperature_c": 144.2
+      },
+      {
+        "video_time_s": 524,
+        "temperature_c": 144.4
+      },
+      {
+        "video_time_s": 525,
+        "temperature_c": 144.6
+      },
+      {
+        "video_time_s": 526,
+        "temperature_c": 144.7
+      },
+      {
+        "video_time_s": 527,
+        "temperature_c": 144.8
+      },
+      {
+        "video_time_s": 528,
+        "temperature_c": 144.9
+      },
+      {
+        "video_time_s": 529,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 530,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 531,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 532,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 533,
+        "temperature_c": 145.0
+      },
+      {
+        "video_time_s": 534,
+        "temperature_c": 145.1
+      },
+      {
+        "video_time_s": 535,
+        "temperature_c": 145.1
+      },
+      {
+        "video_time_s": 536,
+        "temperature_c": 145.1
+      },
+      {
+        "video_time_s": 537,
+        "temperature_c": 145.2
+      },
+      {
+        "video_time_s": 538,
+        "temperature_c": 145.2
+      },
+      {
+        "video_time_s": 539,
+        "temperature_c": 145.3
+      },
+      {
+        "video_time_s": 540,
+        "temperature_c": 145.4
+      },
+      {
+        "video_time_s": 541,
+        "temperature_c": 145.4
+      },
+      {
+        "video_time_s": 542,
+        "temperature_c": 145.5
+      },
+      {
+        "video_time_s": 543,
+        "temperature_c": 145.6
+      },
+      {
+        "video_time_s": 544,
+        "temperature_c": 145.7
+      },
+      {
+        "video_time_s": 545,
+        "temperature_c": 145.8
+      },
+      {
+        "video_time_s": 546,
+        "temperature_c": 145.9
+      },
+      {
+        "video_time_s": 547,
+        "temperature_c": 146.0
+      },
+      {
+        "video_time_s": 548,
+        "temperature_c": 146.1
+      },
+      {
+        "video_time_s": 549,
+        "temperature_c": 146.2
+      },
+      {
+        "video_time_s": 550,
+        "temperature_c": 146.3
+      },
+      {
+        "video_time_s": 551,
+        "temperature_c": 146.4
+      },
+      {
+        "video_time_s": 552,
+        "temperature_c": 146.5
+      },
+      {
+        "video_time_s": 553,
+        "temperature_c": 146.6
+      },
+      {
+        "video_time_s": 554,
+        "temperature_c": 146.8
+      },
+      {
+        "video_time_s": 555,
+        "temperature_c": 146.9
+      },
+      {
+        "video_time_s": 556,
+        "temperature_c": 147.0
+      },
+      {
+        "video_time_s": 557,
+        "temperature_c": 147.1
+      },
+      {
+        "video_time_s": 558,
+        "temperature_c": 147.3
+      },
+      {
+        "video_time_s": 559,
+        "temperature_c": 147.4
+      },
+      {
+        "video_time_s": 560,
+        "temperature_c": 147.5
+      },
+      {
+        "video_time_s": 561,
+        "temperature_c": 147.6
+      },
+      {
+        "video_time_s": 562,
+        "temperature_c": 147.7
+      },
+      {
+        "video_time_s": 563,
+        "temperature_c": 147.9
+      },
+      {
+        "video_time_s": 564,
+        "temperature_c": 148.0
+      },
+      {
+        "video_time_s": 565,
+        "temperature_c": 148.1
+      },
+      {
+        "video_time_s": 566,
+        "temperature_c": 148.2
+      },
+      {
+        "video_time_s": 567,
+        "temperature_c": 148.4
+      },
+      {
+        "video_time_s": 568,
+        "temperature_c": 148.5
+      },
+      {
+        "video_time_s": 569,
+        "temperature_c": 148.6
+      },
+      {
+        "video_time_s": 570,
+        "temperature_c": 148.7
+      },
+      {
+        "video_time_s": 571,
+        "temperature_c": 148.8
+      },
+      {
+        "video_time_s": 572,
+        "temperature_c": 148.9
+      },
+      {
+        "video_time_s": 573,
+        "temperature_c": 149.0
+      },
+      {
+        "video_time_s": 574,
+        "temperature_c": 149.1
+      },
+      {
+        "video_time_s": 575,
+        "temperature_c": 149.2
+      },
+      {
+        "video_time_s": 576,
+        "temperature_c": 149.3
+      },
+      {
+        "video_time_s": 577,
+        "temperature_c": 149.4
+      },
+      {
+        "video_time_s": 578,
+        "temperature_c": 149.5
+      },
+      {
+        "video_time_s": 579,
+        "temperature_c": 149.6
+      },
+      {
+        "video_time_s": 580,
+        "temperature_c": 149.6
+      },
+      {
+        "video_time_s": 581,
+        "temperature_c": 149.7
+      },
+      {
+        "video_time_s": 582,
+        "temperature_c": 149.8
+      },
+      {
+        "video_time_s": 583,
+        "temperature_c": 149.8
+      },
+      {
+        "video_time_s": 584,
+        "temperature_c": 149.9
+      },
+      {
+        "video_time_s": 585,
+        "temperature_c": 149.9
+      },
+      {
+        "video_time_s": 586,
+        "temperature_c": 149.9
+      },
+      {
+        "video_time_s": 587,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 588,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 589,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 590,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 591,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 592,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 593,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 594,
+        "temperature_c": 150.1
+      },
+      {
+        "video_time_s": 595,
+        "temperature_c": 150.1
+      },
+      {
+        "video_time_s": 596,
+        "temperature_c": 150.1
+      },
+      {
+        "video_time_s": 597,
+        "temperature_c": 150.2
+      },
+      {
+        "video_time_s": 598,
+        "temperature_c": 150.2
+      },
+      {
+        "video_time_s": 599,
+        "temperature_c": 150.3
+      },
+      {
+        "video_time_s": 600,
+        "temperature_c": 150.4
+      },
+      {
+        "video_time_s": 601,
+        "temperature_c": 150.4
+      },
+      {
+        "video_time_s": 602,
+        "temperature_c": 150.5
+      },
+      {
+        "video_time_s": 603,
+        "temperature_c": 150.6
+      },
+      {
+        "video_time_s": 604,
+        "temperature_c": 150.7
+      },
+      {
+        "video_time_s": 605,
+        "temperature_c": 150.8
+      },
+      {
+        "video_time_s": 606,
+        "temperature_c": 150.9
+      },
+      {
+        "video_time_s": 607,
+        "temperature_c": 151.0
+      },
+      {
+        "video_time_s": 608,
+        "temperature_c": 151.1
+      },
+      {
+        "video_time_s": 609,
+        "temperature_c": 151.2
+      },
+      {
+        "video_time_s": 610,
+        "temperature_c": 151.3
+      },
+      {
+        "video_time_s": 611,
+        "temperature_c": 151.4
+      },
+      {
+        "video_time_s": 612,
+        "temperature_c": 151.5
+      },
+      {
+        "video_time_s": 613,
+        "temperature_c": 151.6
+      },
+      {
+        "video_time_s": 614,
+        "temperature_c": 151.8
+      },
+      {
+        "video_time_s": 615,
+        "temperature_c": 151.9
+      },
+      {
+        "video_time_s": 616,
+        "temperature_c": 152.0
+      },
+      {
+        "video_time_s": 617,
+        "temperature_c": 152.1
+      },
+      {
+        "video_time_s": 618,
+        "temperature_c": 152.3
+      },
+      {
+        "video_time_s": 619,
+        "temperature_c": 152.4
+      },
+      {
+        "video_time_s": 620,
+        "temperature_c": 152.5
+      },
+      {
+        "video_time_s": 621,
+        "temperature_c": 152.6
+      },
+      {
+        "video_time_s": 622,
+        "temperature_c": 152.7
+      },
+      {
+        "video_time_s": 623,
+        "temperature_c": 152.9
+      },
+      {
+        "video_time_s": 624,
+        "temperature_c": 153.0
+      },
+      {
+        "video_time_s": 625,
+        "temperature_c": 153.1
+      },
+      {
+        "video_time_s": 626,
+        "temperature_c": 153.2
+      },
+      {
+        "video_time_s": 627,
+        "temperature_c": 153.4
+      },
+      {
+        "video_time_s": 628,
+        "temperature_c": 153.5
+      },
+      {
+        "video_time_s": 629,
+        "temperature_c": 153.6
+      },
+      {
+        "video_time_s": 630,
+        "temperature_c": 153.7
+      },
+      {
+        "video_time_s": 631,
+        "temperature_c": 153.8
+      },
+      {
+        "video_time_s": 632,
+        "temperature_c": 153.9
+      },
+      {
+        "video_time_s": 633,
+        "temperature_c": 154.0
+      },
+      {
+        "video_time_s": 634,
+        "temperature_c": 154.1
+      },
+      {
+        "video_time_s": 635,
+        "temperature_c": 154.2
+      },
+      {
+        "video_time_s": 636,
+        "temperature_c": 154.3
+      },
+      {
+        "video_time_s": 637,
+        "temperature_c": 154.4
+      },
+      {
+        "video_time_s": 638,
+        "temperature_c": 154.5
+      },
+      {
+        "video_time_s": 639,
+        "temperature_c": 154.6
+      },
+      {
+        "video_time_s": 640,
+        "temperature_c": 154.6
+      },
+      {
+        "video_time_s": 641,
+        "temperature_c": 154.7
+      },
+      {
+        "video_time_s": 642,
+        "temperature_c": 154.8
+      },
+      {
+        "video_time_s": 643,
+        "temperature_c": 154.8
+      },
+      {
+        "video_time_s": 644,
+        "temperature_c": 154.9
+      },
+      {
+        "video_time_s": 645,
+        "temperature_c": 154.9
+      },
+      {
+        "video_time_s": 646,
+        "temperature_c": 154.9
+      },
+      {
+        "video_time_s": 647,
+        "temperature_c": 155.0
+      },
+      {
+        "video_time_s": 648,
+        "temperature_c": 155.0
+      },
+      {
+        "video_time_s": 649,
+        "temperature_c": 155.0
+      },
+      {
+        "video_time_s": 650,
+        "temperature_c": 155.0
+      },
+      {
+        "video_time_s": 651,
+        "temperature_c": 155.0
+      },
+      {
+        "video_time_s": 652,
+        "temperature_c": 154.9
+      },
+      {
+        "video_time_s": 653,
+        "temperature_c": 154.8
+      },
+      {
+        "video_time_s": 654,
+        "temperature_c": 154.7
+      },
+      {
+        "video_time_s": 655,
+        "temperature_c": 154.5
+      },
+      {
+        "video_time_s": 656,
+        "temperature_c": 154.3
+      },
+      {
+        "video_time_s": 657,
+        "temperature_c": 154.0
+      },
+      {
+        "video_time_s": 658,
+        "temperature_c": 153.8
+      },
+      {
+        "video_time_s": 659,
+        "temperature_c": 153.5
+      },
+      {
+        "video_time_s": 660,
+        "temperature_c": 153.2
+      },
+      {
+        "video_time_s": 661,
+        "temperature_c": 152.9
+      },
+      {
+        "video_time_s": 662,
+        "temperature_c": 152.5
+      },
+      {
+        "video_time_s": 663,
+        "temperature_c": 152.2
+      },
+      {
+        "video_time_s": 664,
+        "temperature_c": 151.8
+      },
+      {
+        "video_time_s": 665,
+        "temperature_c": 151.5
+      },
+      {
+        "video_time_s": 666,
+        "temperature_c": 151.2
+      },
+      {
+        "video_time_s": 667,
+        "temperature_c": 150.8
+      },
+      {
+        "video_time_s": 668,
+        "temperature_c": 150.5
+      },
+      {
+        "video_time_s": 669,
+        "temperature_c": 150.1
+      },
+      {
+        "video_time_s": 670,
+        "temperature_c": 149.8
+      },
+      {
+        "video_time_s": 671,
+        "temperature_c": 149.5
+      },
+      {
+        "video_time_s": 672,
+        "temperature_c": 149.2
+      },
+      {
+        "video_time_s": 673,
+        "temperature_c": 149.0
+      },
+      {
+        "video_time_s": 674,
+        "temperature_c": 148.7
+      },
+      {
+        "video_time_s": 675,
+        "temperature_c": 148.5
+      },
+      {
+        "video_time_s": 676,
+        "temperature_c": 148.3
+      },
+      {
+        "video_time_s": 677,
+        "temperature_c": 148.2
+      },
+      {
+        "video_time_s": 678,
+        "temperature_c": 148.1
+      },
+      {
+        "video_time_s": 679,
+        "temperature_c": 148.0
+      },
+      {
+        "video_time_s": 680,
+        "temperature_c": 148.0
+      },
+      {
+        "video_time_s": 681,
+        "temperature_c": 148.0
+      },
+      {
+        "video_time_s": 682,
+        "temperature_c": 148.1
+      },
+      {
+        "video_time_s": 683,
+        "temperature_c": 148.2
+      },
+      {
+        "video_time_s": 684,
+        "temperature_c": 148.4
+      },
+      {
+        "video_time_s": 685,
+        "temperature_c": 148.7
+      },
+      {
+        "video_time_s": 686,
+        "temperature_c": 148.9
+      },
+      {
+        "video_time_s": 687,
+        "temperature_c": 149.2
+      },
+      {
+        "video_time_s": 688,
+        "temperature_c": 149.6
+      },
+      {
+        "video_time_s": 689,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 690,
+        "temperature_c": 150.4
+      },
+      {
+        "video_time_s": 691,
+        "temperature_c": 150.8
+      },
+      {
+        "video_time_s": 692,
+        "temperature_c": 151.3
+      },
+      {
+        "video_time_s": 693,
+        "temperature_c": 151.7
+      },
+      {
+        "video_time_s": 694,
+        "temperature_c": 152.2
+      },
+      {
+        "video_time_s": 695,
+        "temperature_c": 152.7
+      },
+      {
+        "video_time_s": 696,
+        "temperature_c": 153.2
+      },
+      {
+        "video_time_s": 697,
+        "temperature_c": 153.7
+      },
+      {
+        "video_time_s": 698,
+        "temperature_c": 154.3
+      },
+      {
+        "video_time_s": 699,
+        "temperature_c": 154.8
+      },
+      {
+        "video_time_s": 700,
+        "temperature_c": 155.3
+      },
+      {
+        "video_time_s": 701,
+        "temperature_c": 155.8
+      },
+      {
+        "video_time_s": 702,
+        "temperature_c": 156.3
+      },
+      {
+        "video_time_s": 703,
+        "temperature_c": 156.7
+      },
+      {
+        "video_time_s": 704,
+        "temperature_c": 157.2
+      },
+      {
+        "video_time_s": 705,
+        "temperature_c": 157.6
+      },
+      {
+        "video_time_s": 706,
+        "temperature_c": 158.0
+      },
+      {
+        "video_time_s": 707,
+        "temperature_c": 158.4
+      },
+      {
+        "video_time_s": 708,
+        "temperature_c": 158.8
+      },
+      {
+        "video_time_s": 709,
+        "temperature_c": 159.1
+      },
+      {
+        "video_time_s": 710,
+        "temperature_c": 159.3
+      },
+      {
+        "video_time_s": 711,
+        "temperature_c": 159.6
+      },
+      {
+        "video_time_s": 712,
+        "temperature_c": 159.8
+      },
+      {
+        "video_time_s": 713,
+        "temperature_c": 159.9
+      },
+      {
+        "video_time_s": 714,
+        "temperature_c": 160.0
+      },
+      {
+        "video_time_s": 715,
+        "temperature_c": 160.0
+      },
+      {
+        "video_time_s": 716,
+        "temperature_c": 159.9
+      },
+      {
+        "video_time_s": 717,
+        "temperature_c": 159.7
+      },
+      {
+        "video_time_s": 718,
+        "temperature_c": 159.4
+      },
+      {
+        "video_time_s": 719,
+        "temperature_c": 158.9
+      },
+      {
+        "video_time_s": 720,
+        "temperature_c": 158.5
+      },
+      {
+        "video_time_s": 721,
+        "temperature_c": 158.1
+      },
+      {
+        "video_time_s": 722,
+        "temperature_c": 157.6
+      },
+      {
+        "video_time_s": 723,
+        "temperature_c": 157.3
+      },
+      {
+        "video_time_s": 724,
+        "temperature_c": 157.1
+      },
+      {
+        "video_time_s": 725,
+        "temperature_c": 157.0
+      },
+      {
+        "video_time_s": 726,
+        "temperature_c": 156.9
+      },
+      {
+        "video_time_s": 727,
+        "temperature_c": 156.6
+      },
+      {
+        "video_time_s": 728,
+        "temperature_c": 156.2
+      },
+      {
+        "video_time_s": 729,
+        "temperature_c": 155.6
+      },
+      {
+        "video_time_s": 730,
+        "temperature_c": 154.9
+      },
+      {
+        "video_time_s": 731,
+        "temperature_c": 154.0
+      },
+      {
+        "video_time_s": 732,
+        "temperature_c": 153.1
+      },
+      {
+        "video_time_s": 733,
+        "temperature_c": 152.1
+      },
+      {
+        "video_time_s": 734,
+        "temperature_c": 151.1
+      },
+      {
+        "video_time_s": 735,
+        "temperature_c": 150.0
+      },
+      {
+        "video_time_s": 736,
+        "temperature_c": 148.8
+      },
+      {
+        "video_time_s": 737,
+        "temperature_c": 147.7
+      },
+      {
+        "video_time_s": 738,
+        "temperature_c": 146.6
+      },
+      {
+        "video_time_s": 739,
+        "temperature_c": 145.5
+      },
+      {
+        "video_time_s": 740,
+        "temperature_c": 144.5
+      },
+      {
+        "video_time_s": 741,
+        "temperature_c": 143.5
+      },
+      {
+        "video_time_s": 742,
+        "temperature_c": 142.6
+      },
+      {
+        "video_time_s": 743,
+        "temperature_c": 141.8
+      },
+      {
+        "video_time_s": 744,
+        "temperature_c": 141.2
+      },
+      {
+        "video_time_s": 745,
+        "temperature_c": 140.6
+      },
+      {
+        "video_time_s": 746,
+        "temperature_c": 140.2
+      },
+      {
+        "video_time_s": 747,
+        "temperature_c": 140.0
+      },
+      {
+        "video_time_s": 747.591,
+        "temperature_c": 140.0
+      }
+    ]
+  }
+}
