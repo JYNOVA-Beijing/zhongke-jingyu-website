@@ -25,6 +25,15 @@
 <script src="./app.js" defer>
 </script>
 <style>.kitchen-entry-links{display:grid;gap:8px;margin-top:auto;padding-top:22px}.kitchen-entry-links a{display:block;padding:10px 12px;border:1px solid #ffffff2b;border-radius:5px;font-size:12px;color:#efe9ff;text-decoration:none}.kitchen-entry-links a:hover{border-color:#a181fb;background:#a181fb1a}.portfolio-kitchen-links{display:grid;gap:8px;margin-top:18px}.portfolio-kitchen-links a{display:flex;justify-content:space-between;align-items:center;border:1px solid #ffffff30;padding:10px 12px;color:#f5f0ff;text-decoration:none;font-size:13px}.portfolio-kitchen-links a:hover{border-color:#a181fb;background:#a181fb1a}.portfolio-kitchen-links small{font-size:11px;color:#b8a7d4}</style>
+<style>
+#zh-film-open{display:inline-flex;align-items:center;gap:7px;margin-top:14px;border:1px solid #bba1ff66;background:#aa81ff0c;color:#dacaff;font:500 13px/1.4 sans-serif;border-radius:24px;padding:7px 14px;cursor:pointer}
+#zh-film-open:hover{background:#ae8eff26;color:white}
+#zh-film{position:fixed;inset:0;margin:auto;width:min(520px,92vw);max-width:92vw;max-height:90dvh;padding:0;border:1px solid #ffffff25;border-radius:15px;background:#16141d;color:white;overflow:auto;box-shadow:0 20px 70px #0009}
+#zh-film::backdrop{background:#06050bb3}
+#zh-film>div{display:flex;align-items:center;justify-content:space-between;padding:5px 8px 5px 16px;font-size:14px}
+#zh-film button{background:none;border:0;color:white;font:24px/1 sans-serif;width:38px;height:38px;cursor:pointer}
+#zh-film video{position:static;display:block;width:100%;height:auto;max-height:65dvh;object-fit:contain;background:black}
+</style>
 </head>
 <body>
  <a class="skip" href="#main">跳至正文</a>
@@ -402,7 +411,7 @@
 <p class="eyebrow">LESS COMPLEXITY. MORE SERVICE.</p>
 <div>
 <h2>提出需求。确认方案。<br>接下来的事，有迹可循。</h2>
-<p>复杂的系统留在背后。<br>让用户看清每一步，知道下一步。</p>
+<p>复杂的系统留在背后。<br>让用户看清每一步，知道下一步。</p><button id="zh-film-open" type="button" aria-haspopup="dialog" aria-controls="zh-film" aria-label="观看智服云枢短片"><span aria-hidden="true">▷</span> 观看短片</button>
 </div>
 </div>
   <div class="triptych">
@@ -1336,6 +1345,23 @@
 </dialog>
  <div id="toast" role="status" aria-live="polite">
 </div>
+<dialog id="zh-film" aria-label="智服云枢短片">
+<div>智服云枢<button type="button" aria-label="关闭短片" autofocus>×</button></div>
+<video controls playsinline preload="none" aria-label="智服云枢介绍"></video>
+</dialog>
+<script>
+(()=>{
+ const d=document.getElementById('zh-film'),v=d.querySelector('video')
+ document.getElementById('zh-film-open').onclick=()=>{
+   d.showModal()
+   v.src='./zhifu-intro.mp4'
+   v.play().catch(()=>{})
+ }
+ d.querySelector('button').onclick=()=>d.close()
+ d.addEventListener('click',e=>{if(e.target===d)d.close()})
+ d.addEventListener('close',()=>{v.pause();v.removeAttribute('src');v.load()})
+})()
+</script>
 </body>
 </html>
 
